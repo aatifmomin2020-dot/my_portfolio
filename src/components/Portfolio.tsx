@@ -187,7 +187,7 @@ export const Hero = () => {
 </div>  
 
           <div className="flex items-center gap-6">
-            <a href="" target="_blank" className="text-slate-400 hover:text-white transition-colors">
+            <a href="https://github.com/aatifmomin2020-dot" target="_blank" className="text-slate-400 hover:text-white transition-colors">
               <Github size={24} />
             </a>
             <a href="https://linkedin.com/in/atifali-momin-71b398391" target="_blank" className="text-slate-400 hover:text-white transition-colors">
@@ -516,7 +516,7 @@ export const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-slate-500 uppercase tracking-widest font-bold">Email</p>
-                  <a href="mailto:aatifmomin2020@gmail.com" className="text-lg font-medium hover:text-primary transition-colors">aatifmomin2020@gmail.com</a>
+                  <a href="mailto:atifalimomin85@gmail.com" className="text-lg font-medium hover:text-primary transition-colors">aatifmomin2020@gmail.com</a>
                 </div>
               </div>
               <div className="flex items-center gap-6">
@@ -534,7 +534,7 @@ export const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-slate-500 uppercase tracking-widest font-bold">LinkedIn</p>
-                  <a href="https://linkedin.com/in/atifali-momin-71b398391" target="_blank" className="text-lg font-medium hover:text-accent transition-colors">Atif Ali Momin</a>
+                  <a href="https://linkedin.com/in/atifali-momin-71b398391" target="_blank" className="text-lg font-medium hover:text-accent transition-colors">AtifAli Momin</a>
                 </div>
               </div>
             </div>
@@ -589,7 +589,7 @@ export const Footer = () => {
           <a href="https://www.linkedin.com/in/atifali-momin-71b398391/" target="_blank" className="text-slate-500 hover:text-white transition-colors">
             <Linkedin size={20} />
           </a>
-          <a href="mailto:aatifmomin2020@gmail.com" className="text-slate-500 hover:text-white transition-colors">
+          <a href="mailto:atifalimomin85@gmail.com" className="text-slate-500 hover:text-white transition-colors">
             <Mail size={20} />
           </a>
         </div>
